@@ -1,0 +1,1 @@
+<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Gas Tracker</title></head><body><h1>Cross-Chain Gas Tracker</h1><p>Live gas for Ethereum, BSC, Polygon, Arbitrum, Optimism, Base, Avalanche</p><p>Deploy your own? 1 USDT → TEwbbfoUtQTTfQFFD6fbLcnSD7tdrdpRx6</p></body></html>
